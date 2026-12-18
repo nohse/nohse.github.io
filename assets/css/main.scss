@@ -107,3 +107,105 @@ h1:before, .anchor:before {
     background-color: #00369f;
     font-size: .8em;
 }
+
+/* ---- Wrap-friendly lists: dates in their own column, tags never split ---- */
+.nowrap {
+    white-space: nowrap;
+}
+
+.page__content {
+    .timeline,
+    .pubs {
+        list-style: none;
+        margin: 0 0 1em;
+        padding: 0;
+    }
+
+    .timeline li {
+        display: grid;
+        grid-template-columns: 4.6em minmax(0, 1fr);
+        column-gap: 1em;
+        margin-bottom: .4em;
+    }
+
+    .timeline.wide li {
+        grid-template-columns: 8.6em minmax(0, 1fr);
+    }
+
+    .timeline .when {
+        color: #8a8a8a;
+        white-space: nowrap;
+        font-variant-numeric: tabular-nums;
+    }
+
+    .timeline .sub {
+        display: block;
+        font-size: .88em;
+        color: #8a8a8a;
+    }
+
+    .pubs li {
+        margin-bottom: 1.1em;
+    }
+
+    .venues {
+        margin-bottom: .15em;
+    }
+
+    .venue {
+        display: inline-block;
+        margin: 0 .4em .2em 0;
+        padding: .05em .55em;
+        border-radius: 4px;
+        font-size: .75em;
+        font-weight: 600;
+        white-space: nowrap;
+        color: #00369f;
+        background: #e8eefb;
+    }
+
+    .pub-title {
+        display: block;
+        font-weight: 700;
+        line-height: 1.45;
+        text-decoration: none;
+    }
+
+    a.pub-title:hover {
+        text-decoration: underline;
+    }
+
+    .pub-authors,
+    .pub-links {
+        display: block;
+        font-size: .92em;
+    }
+
+    .pub-links {
+        color: #8a8a8a;
+    }
+
+    /* keep each author's name on one line */
+    .pub-authors > b,
+    .pub-authors > span {
+        white-space: nowrap;
+    }
+}
+
+@media (max-width: 599px) {
+    .page__content .timeline.wide li {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+}
+
+/* keep the name on one line in the sidebar / phone header */
+.sidebar .author__name {
+    white-space: nowrap;
+}
+
+@media (min-width: 1024px) and (max-width: 1279px) {
+    .sidebar .author__name {
+        font-size: 1.25em;
+    }
+}
