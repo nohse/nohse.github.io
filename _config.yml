@@ -1,17 +1,126 @@
-title: "SeongHyeon Noh"
-description: "SeongHyeon Noh - M.S. student at Korea University (MIIL). Multimodal AI, generative AI and bias mitigation."
-url: "https://nohse.github.io"
+# Site Settings (based on the AcadHomepage template, MIT License - see LICENSE)
+title                    : "SeongHyeon Noh"
+description              : "Multimodal AI · Generative AI · Bias Mitigation"
+repository               : "nohse/nohse.github.io"
+url                      : "https://nohse.github.io"
 
-# --- Sidebar profile ---------------------------------------------------
-# Edit these values to update the sidebar. Leave a value empty to hide it.
-name: "SeongHyeon Noh"
-position: "M.S. Student"
-location: "Seoul, Korea"
-affiliation: "MIIL, Korea University"
-affiliation_url: "https://miil.korea.ac.kr/"
+# google analytics
+google_analytics_id      :  # get google_analytics_id from https://analytics.google.com/analytics/
 
-social:
-  email: "watercar67@naver.com"
-  google_scholar: "https://scholar.google.com/citations?user=yMJ8mCAAAAAJ&hl=en"
-  github: "https://github.com/nohse"
-  linkedin:
+# SEO Related
+google_site_verification :
+bing_site_verification   :
+baidu_site_verification  :
+
+# Site Author (sidebar) - leave a value empty to hide it
+author:
+  name             : "SeongHyeon Noh"
+  avatar           : "images/profile.jpg"
+  bio              : "M.S. Student, Korea University"
+  location         : "Seoul, Korea"
+  employer         : "MIIL, Korea University"
+  googlescholar    : "https://scholar.google.com/citations?user=yMJ8mCAAAAAJ&hl=en"
+  email            : "watercar67@naver.com"
+  github           : "nohse"          # GitHub username
+  linkedin         :                  # LinkedIn username (the part after linkedin.com/in/)
+
+
+# Reading Files
+include:
+  - .htaccess
+  - _pages
+  - files
+exclude:
+  - docs
+  - "*.sublime-project"
+  - "*.sublime-workspace"
+  - .asset-cache
+  - .bundle
+  - .jekyll-assets-cache
+  - .sass-cache
+  - .github
+  - CHANGELOG
+  - Capfile
+  - Gemfile
+  - Gemfile.lock
+  - Gruntfile.js
+  - LICENSE
+  - README
+  - README.md
+  - Rakefile
+  - config
+  - gulpfile.js
+  - log
+  - node_modules
+  - package.json
+  - tmp
+  - vendor
+keep_files:
+  - .git
+  - .svn
+encoding: "utf-8"
+markdown_ext: "markdown,mkdown,mkdn,mkd,md"
+
+
+# Conversion
+markdown: kramdown
+highlighter: rouge
+lsi: false
+excerpt_separator: "\n\n"
+incremental: false
+
+
+# Markdown Processing
+kramdown:
+  input: GFM
+  hard_wrap: false
+  auto_ids: true
+  footnote_nr: 1
+  entity_output: as_char
+  toc_levels: 1..6
+  smart_quotes: lsquo,rsquo,ldquo,rdquo
+  enable_coderay: false
+
+# Defaults
+defaults:
+  # _pages
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: default
+      author_profile: true
+
+
+# Sass/SCSS
+sass:
+  sass_dir: _sass
+  style: compressed
+
+
+# Outputting
+permalink: /:categories/:title/
+timezone: Asia/Seoul
+
+
+# Plugins
+plugins:
+  - jekyll-paginate
+  - jekyll-sitemap
+  - jekyll-gist
+  - jekyll-feed
+  - jekyll-redirect-from
+# mimic GitHub Pages with --safe
+whitelist:
+  - jekyll-paginate
+  - jekyll-sitemap
+  - jekyll-gist
+  - jekyll-feed
+  - jemoji
+
+
+# HTML Compression
+compress_html:
+  clippings: all
+  ignore:
+    envs: development
