@@ -51,7 +51,7 @@ I'm SeongHyeon Noh, an M.S. student at Korea University, advised by [Prof. Paul 
 
 <ul class="list">
 <li>
-<div class="row"><span><b>M.S. Student</b>, Korea University</span><span class="date">2026 – Present</span></div>
+<div class="row"><span><b>M.S. Student</b>, Korea University</span><span class="date">Mar 2026 – Present</span></div>
 </li>
 <li>
 <div class="row"><span><b>B.S. in Data Science</b>, Sejong University</span><span class="date">Mar 2020 – Feb 2026</span></div>
