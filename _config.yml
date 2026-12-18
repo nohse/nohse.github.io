@@ -1,10 +1,17 @@
 title: "SeongHyeon Noh"
+description: "SeongHyeon Noh - multimodal AI, generative AI and bias mitigation. MIIL, Korea University."
 url: "https://nohse.github.io"
+
+# --- Sidebar profile ---------------------------------------------------
+# Edit these values to update the sidebar. Leave a value empty to hide it.
 name: "SeongHyeon Noh"
-position: "undergraduate research student at Korea University"
+position:
 location: "Seoul, Korea"
 affiliation: "MIIL, Korea University"
-email: "watercar67@naver.com"
-google_scholar: "https://scholar.google.com/citations?user=yMJ8mCAAAAAJ&hl=en&oi=sra" 
-github: "https://github.com/nohse"
-linkedin: "https://www.linkedin.com/in/your-id/"
+affiliation_url: "https://miil.korea.ac.kr/"
+
+social:
+  email: "watercar67@naver.com"
+  google_scholar: "https://scholar.google.com/citations?user=yMJ8mCAAAAAJ&hl=en"
+  github: "https://github.com/nohse"
+  linkedin:

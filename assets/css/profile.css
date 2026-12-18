@@ -8,181 +8,239 @@ body {
     font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
     background-color: #ffffff;
     color: #333;
+    font-size: 15px;
     line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+}
+
+a {
+    color: #0a7fc2;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
 }
 
 .container {
-    max-width: 1300px;
+    max-width: 1080px;
     margin: 0 auto;
-    padding: 60px 40px;
+    padding: 64px 32px;
     display: grid;
-    grid-template-columns: 300px 1fr;
-    gap: 0px;
+    grid-template-columns: 240px 1fr;
+    gap: 56px;
 }
 
-/* Sidebar Styles */
+/* ---------- Sidebar ---------- */
 .sidebar {
     position: sticky;
-    top: 60px;
-    height: fit-content;
-    margin-top: 60px; 
+    top: 64px;
+    align-self: start;
 }
 
 .profile-image {
-    width: 120%;
-    max-width: 120px;
+    display: block;
+    width: 140px;
     height: auto;
     border-radius: 8px;
-    margin-bottom: 20px;
-    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
-    display: block;
+    margin-bottom: 18px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
 }
 
 .name {
-    font-size: 16px;
+    font-size: 20px;
     font-weight: 700;
-    color: #333;
-    margin-bottom: 10px;
+    line-height: 1.3;
+    color: #222;
 }
 
 .title {
+    margin-top: 4px;
     font-size: 14px;
     color: #666;
-    margin-bottom: 30px;
-    line-height: 1.5;
 }
 
 .info-item {
     display: flex;
     align-items: center;
-    margin-bottom: 15px;
+    margin-top: 10px;
     font-size: 14px;
     color: #555;
 }
 
+.info-item:first-of-type {
+    margin-top: 14px;
+}
+
 .info-item i {
-    width: 20px;
-    margin-right: 10px;
-    color: #666;
+    width: 18px;
+    margin-right: 8px;
+    text-align: center;
+    color: #777;
+}
+
+.info-item a {
+    color: inherit;
 }
 
 .links {
-    margin-top: 25px;
+    margin-top: 18px;
 }
 
 .link-item {
     display: block;
-    color: #000000;
-    text-decoration: none;
-    margin-bottom: 12px;
+    margin-bottom: 6px;
     font-size: 14px;
-    transition: color 0.2s;
-}
-
-.link-item:hover {
-    color: #333333;
-    text-decoration: underline;
+    color: #222;
 }
 
 .link-item i {
-    width: 20px;
+    width: 18px;
     margin-right: 8px;
+    text-align: center;
 }
 
-/* LinkedIn icon color */
 .link-item.linkedin i {
     color: #0077b5;
 }
 
-/* Main Content Styles */
-.main-content {
-    background: white;
-    padding: 50px;
-    border-radius: 0;
-    box-shadow: none;
-}
-
-.main-content section {
-    margin-bottom: 50px;
-}
-
+/* ---------- Main ---------- */
 .main-content h2 {
-    font-size: 24px;
-    color: #333;
-    margin-bottom: 25px;
-    font-weight: 700;
+    margin: 36px 0 14px;
+    padding-bottom: 6px;
     border-bottom: 1px solid #e7e7e7;
-    padding-bottom: 10px;
+    font-size: 19px;
+    font-weight: 700;
+    color: #222;
+}
+
+.main-content h2:first-child {
+    margin-top: 0;
+}
+
+.main-content h3 {
+    margin: 18px 0 8px;
+    font-size: 12.5px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #888;
 }
 
 .main-content p {
-    font-size: 16px;
-    line-height: 1.8;
-    color: #555;
-    margin-bottom: 15px;
+    margin-bottom: 10px;
+    color: #444;
 }
 
-.main-content a {
-    color: #0099cc;
-    text-decoration: none;
+/* Compact entry lists (publications, experience, education, awards) */
+.list {
+    list-style: none;
 }
 
-.main-content a:hover {
-    text-decoration: underline;
+.list li {
+    margin-bottom: 12px;
 }
 
-.main-content ul {
-    list-style: disc;
-    padding: 0;
+.list li:last-child {
+    margin-bottom: 0;
 }
 
-.main-content li {
-    margin-bottom: 30px;
+.row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 16px;
 }
 
-.main-content li strong {
-    font-weight: 700;
-    font-size: 17px;
-    color: #333;
-    display: block;
-    margin-bottom: 5px;
-}
-
-.main-content li em {
-    font-size: 14px;
+.date {
+    flex-shrink: 0;
+    font-size: 13.5px;
     color: #888;
-    font-style: italic;
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
 }
 
-.main-content p + p {
-    margin-top: 15px;
+.pub-title {
+    display: block;
+    font-weight: 600;
+    line-height: 1.45;
+    color: #222;
 }
 
-.main-content > h2:not(:first-child) {
-    margin-top: 50px;
+.pub-authors {
+    display: block;
+    font-size: 14px;
+    color: #555;
 }
 
-/* Responsive Design */
-@media (max-width: 968px) {
+.pub-authors b {
+    color: #222;
+}
+
+.pub-venue {
+    display: block;
+    font-size: 13.5px;
+    color: #777;
+}
+
+.pub-venue i {
+    color: #555;
+}
+
+.tag {
+    display: inline-block;
+    margin-right: 4px;
+    padding: 0 6px;
+    border-radius: 4px;
+    font-size: 11.5px;
+    font-weight: 600;
+    line-height: 1.6;
+    color: #8a6100;
+    background: #fff3d1;
+}
+
+.tag-gray {
+    color: #555;
+    background: #eeeeee;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 860px) {
     .container {
         grid-template-columns: 1fr;
-        gap: 40px;
+        gap: 32px;
+        padding: 40px 20px;
     }
-    
+
     .sidebar {
         position: static;
         text-align: center;
     }
-    
+
     .profile-image {
-        margin: 0 auto 20px;
+        width: 120px;
+        margin: 0 auto 16px;
     }
-    
+
     .info-item {
         justify-content: center;
     }
-    
-    .main-content {
-        padding: 30px;
+
+    .links {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 4px 16px;
+    }
+
+    .link-item {
+        margin-bottom: 0;
+    }
+}
+
+@media (max-width: 520px) {
+    .row {
+        flex-direction: column;
+        gap: 0;
     }
 }
