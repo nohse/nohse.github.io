@@ -5,7 +5,7 @@ title: "SeongHyeon Noh"
 
 ## About
 
-I'm SeongHyeon Noh, working with [Prof. Paul Hongsuck Seo](https://phseo.github.io/) at the [Multimodal Interactive Intelligence Laboratory (MIIL)](https://miil.korea.ac.kr/), Korea University. My research interests center on multimodal AI, generative AI, and bias mitigation.
+I'm SeongHyeon Noh, an M.S. student at Korea University, advised by [Prof. Paul Hongsuck Seo](https://phseo.github.io/) in the [Multimodal Interactive Intelligence Laboratory (MIIL)](https://miil.korea.ac.kr/). My research interests center on multimodal AI, generative AI, and bias mitigation.
 
 ## Publications
 
@@ -40,7 +40,7 @@ I'm SeongHyeon Noh, working with [Prof. Paul Hongsuck Seo](https://phseo.github.
 
 <ul class="list">
 <li>
-<div class="row"><span><b>MIIL, Korea University</b> · Research Student (Advisor: Prof. Paul Hongsuck Seo)</span><span class="date">Sep 2025 – Present</span></div>
+<div class="row"><span><b>MIIL, Korea University</b> · Advisor: Prof. Paul Hongsuck Seo</span><span class="date">Sep 2025 – Present</span></div>
 </li>
 <li>
 <div class="row"><span><b>MMAI Lab, Sejong University</b> · Undergraduate Researcher</span><span class="date">Jun 2024 – Aug 2025</span></div>
@@ -50,6 +50,9 @@ I'm SeongHyeon Noh, working with [Prof. Paul Hongsuck Seo](https://phseo.github.
 ## Education
 
 <ul class="list">
+<li>
+<div class="row"><span><b>M.S. Student</b>, Korea University</span><span class="date">2026 – Present</span></div>
+</li>
 <li>
 <div class="row"><span><b>B.S. in Data Science</b>, Sejong University</span><span class="date">Mar 2020 – Feb 2026</span></div>
 </li>

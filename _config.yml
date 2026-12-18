@@ -1,11 +1,11 @@
 title: "SeongHyeon Noh"
-description: "SeongHyeon Noh - multimodal AI, generative AI and bias mitigation. MIIL, Korea University."
+description: "SeongHyeon Noh - M.S. student at Korea University (MIIL). Multimodal AI, generative AI and bias mitigation."
 url: "https://nohse.github.io"
 
 # --- Sidebar profile ---------------------------------------------------
 # Edit these values to update the sidebar. Leave a value empty to hide it.
 name: "SeongHyeon Noh"
-position:
+position: "M.S. Student"
 location: "Seoul, Korea"
 affiliation: "MIIL, Korea University"
 affiliation_url: "https://miil.korea.ac.kr/"
