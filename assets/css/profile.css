@@ -141,8 +141,18 @@ a:hover {
     margin-bottom: 12px;
 }
 
+.list.tight li {
+    margin-bottom: 6px;
+}
+
 .list li:last-child {
     margin-bottom: 0;
+}
+
+.sub {
+    display: block;
+    font-size: 13.5px;
+    color: #777;
 }
 
 .row {
@@ -227,8 +237,9 @@ a:hover {
         gap: 0;
     }
 
-    /* keep the year beside publication titles on phones */
-    .row.pub {
+    /* keep the year beside publication titles and awards on phones */
+    .row.pub,
+    .row.year {
         flex-direction: row;
         gap: 12px;
     }
