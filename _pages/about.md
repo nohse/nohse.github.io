@@ -30,7 +30,7 @@ My research interests center on **multimodal AI**, **generative AI**, and **bias
 
 <ul class="pubs">
 <li>
-<div class="venues"><span class="venue">Mathematics 2025</span><span class="venue">CVPR 2025 Workshop</span></div>
+<div class="venues"><span class="venue">Mathematics 2025</span> <span class="venue">CVPR 2025 Workshop</span></div>
 <a class="pub-title" href="https://doi.org/10.3390/math13223656">HQD-EM: Robust VQA Through Hierarchical Question Decomposition Bias Module and Ensemble Adaptive Angular Margin Loss</a>
 <span class="pub-authors"><b>SeongHyeon Noh</b>, <span>Jae Won Cho</span></span>
 <span class="pub-links"><a href="https://doi.org/10.3390/math13223656">Paper</a> · <a href="https://github.com/nohse/HQD-EM">Code</a> · IF 2.2, Q1</span>
