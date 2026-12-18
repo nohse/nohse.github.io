@@ -13,24 +13,26 @@ I'm SeongHyeon Noh, working with [Prof. Paul Hongsuck Seo](https://phseo.github.
 
 <ul class="list">
 <li>
-<span class="pub-title">HQD-EM: Robust VQA Through Hierarchical Question Decomposition Bias Module and Ensemble Adaptive Angular Margin Loss</span>
+<div class="row pub"><span class="pub-title">HQD-EM: Robust VQA Through Hierarchical Question Decomposition Bias Module and Ensemble Adaptive Angular Margin Loss</span><span class="date">2025</span></div>
 <span class="pub-authors"><b>SeongHyeon Noh</b>, Jae Won Cho</span>
-<span class="pub-venue"><i>Mathematics</i>, 2025 · IF 2.2, Q1 (top 10%) · <a href="https://doi.org/10.3390/math13223656">Paper</a></span>
+<span class="pub-venue"><i>Mathematics</i> · IF 2.2, Q1 (top 10%) · <a href="https://doi.org/10.3390/math13223656">Paper</a></span>
 </li>
 </ul>
 
-### Under Review & Preprints
+### Preprints
 
 <ul class="list">
 <li>
-<span class="pub-title">How Structural Characteristics Shape Failures in LLM Multi-Agent Systems: A Survey</span>
-<span class="pub-authors"><b>SeongHyeon Noh</b>, Dosung Lee, Sumin An, Taehoon Kim, Paul Hongsuck Seo</span>
-<span class="pub-venue"><span class="tag">Under review</span> 2026</span>
+<div class="row pub"><span class="pub-title">Self-Guided Debiasing: Mitigating Multi-Faceted Bias via Internal Generative Priors</span><span class="date">2026</span></div>
+<span class="pub-authors"><b>SeongHyeon Noh</b>, Sehwan Park, Paul Hongsuck Seo</span>
 </li>
 <li>
-<span class="pub-title">Can LLMs Model the Physical World? Training Navigation Agents in Language World Models</span>
+<div class="row pub"><span class="pub-title">How Structural Characteristics Shape Failures in LLM Multi-Agent Systems: A Survey</span><span class="date">2026</span></div>
+<span class="pub-authors"><b>SeongHyeon Noh</b>, Dosung Lee, Sumin An, Taehoon Kim, Paul Hongsuck Seo</span>
+</li>
+<li>
+<div class="row pub"><span class="pub-title">Can LLMs Model the Physical World? Training Navigation Agents in Language World Models</span><span class="date">2026</span></div>
 <span class="pub-authors">Yoonsoo Choi, Hyunji Min, Leekyeung Han, <b>SeongHyeon Noh</b>, Paul Hongsuck Seo</span>
-<span class="pub-venue"><span class="tag tag-gray">Preprint</span> 2026</span>
 </li>
 </ul>
 
